@@ -1,0 +1,31 @@
+.like {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.like svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.like:hover { border-color: var(--marigold); color: var(--ink); }
+
+.liked {
+  background: #fdf3dc;
+  border-color: var(--marigold);
+  color: #8a5a00;
+}
+
+.liked svg { fill: var(--marigold); stroke: #8a5a00; }

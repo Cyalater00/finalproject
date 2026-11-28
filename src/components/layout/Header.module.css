@@ -1,0 +1,103 @@
+.header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0.65rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.nav a {
+  display: block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  color: var(--muted);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: var(--teal-dark);
+  background: var(--bg);
+}
+
+.nav a[aria-current='page'] {
+  color: var(--teal-dark);
+}
+
+.greeting {
+  padding: 0.4rem 0.65rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.logoutButton {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--teal-dark);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.logoutButton:hover {
+  border-color: var(--teal);
+  background: var(--bg);
+}
+
+.loginLink {
+  border: 1px solid var(--teal);
+}
+
+@media (max-width: 640px) {
+  .inner {
+    justify-content: center;
+    padding: 0.75rem 1rem;
+  }
+
+  .brand {
+    font-size: 1.2rem;
+  }
+
+  .nav {
+    justify-content: center;
+  }
+
+  .nav a {
+    padding: 0.4rem 0.55rem;
+    font-size: 0.9rem;
+  }
+}

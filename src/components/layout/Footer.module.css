@@ -1,0 +1,9 @@
+.footer {
+  background: var(--teal-dark);
+  color: #dbe8e5;
+  text-align: center;
+  padding: 1.5rem 1.25rem;
+  font-size: 0.95rem;
+}
+
+.footer p { margin: 0; }
