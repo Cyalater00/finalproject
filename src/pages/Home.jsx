@@ -25,31 +25,15 @@ function Home() {
               </Link>
             )}
           </div>
-          <p className={styles.note}>Practical growing notes for sunny windowsills and tiny balconies.</p>
+          <p className={styles.note}>
+            Practical growing notes for sunny windowsills and tiny balconies.
+          </p>
         </div>
 
-        <div className={styles.art} aria-label="Illustration of a balcony garden" role="img">
-          <div className={styles.sun} />
-          <div className={styles.artLabel}>GROW WHERE YOU ARE</div>
-          <div className={styles.plant}>
-            <span />
-            <span />
-            <span />
-            <span />
-            <i />
-          </div>
-          <div className={`${styles.plant} ${styles.plantTwo}`}>
-            <span />
-            <span />
-            <span />
-            <i />
-          </div>
-          <div className={styles.pot} />
-          <div className={`${styles.pot} ${styles.potTwo}`} />
-          <div className={styles.artCaption}>
-            <span>FIELD NOTE NO. 01</span>
-            <strong>Start with what you have.</strong>
-          </div>
+        <div className={styles.art}>
+          <img src="/logo.svg" alt="" />
+          <p>GROW WHERE YOU ARE</p>
+          <strong>Start with what you have.</strong>
         </div>
       </div>
 
